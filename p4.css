@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Quicksand:wght@300..700&display=swap');
+*
+{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: "Quicksand", sans-serif;
+    min-height: 100vh;
+    background:linear-gradient(to top,#120f0f,rgb(64, 44, 178));
+}
+.curd
+{
+    width:80% ;
+    margin: auto;
+}
+.head
+{
+    text-align: center;
+    margin: 1rem 0;
+    color:#fff
+}
+.head h2{
+    font-size: 35px;
+}
+.head p{
+    font-size: 18px;
+    font-weight: 500;
+}
+input,
+#submit
+{
+    width: 100%;
+    padding: 10px 5px;
+    margin: 5px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    color:#000000;
+    transition: all ease .5s;
+}
+input:focus
+{
+background-color:rgb(21, 22, 28);
+color: #fff;
+scale: 1.2;
+}
+.price input
+{
+    width:20% ;
+    
+}
+#total
+{
+    background-color: rgb(160, 12, 12);
+    padding: 5px 2px;
+    border-radius: 8px;
+    
+}
+#total::before
+{
+    content: "Total: ";
+}
+#submit
+{
+ background:linear-gradient(to right,#120f0f,rgb(41, 13, 201));
+ color: #fff;
+}
+#submit:hover
+{
+    letter-spacing: 1.6px;
+    scale: 1.1;
+}
+.btn
+{
+    
+display: flex;
+justify-content: space-between;
+margin: .5rem;
+}
+#btntit,
+#btncat
+{
+background:linear-gradient(to right,#120f0f,rgb(41, 13, 201));
+width: 40%;
+padding: 7px;
+border-radius: 10px;
+color: #fff;
+ transition: all ease .5s;
+ outline: none;
+ border: none;
+ text-transform: capitalize;
+}
+#btntit:hover,
+#btncat:hover
+{
+    scale: 1.1;
+    letter-spacing: 1.6px;
+}
+table{
+    width: 100%;
+   margin: 15px;
+    color: #fff;
+    text-align: center;
+}
+button,
+#deleteall{
+background:linear-gradient(to right,#120f0f,rgb(41, 13, 201));
+padding: 4px;
+border-radius: 10px;
+color: #fff;
+outline: none;
+border: none;
+margin: 8px;
+transition: all ease .5s;
+text-align: center;
+}
+button:hover,
+#deleteall:hover{
+     scale: 1.1;
+    letter-spacing: 1.6px;
+}
+
+
